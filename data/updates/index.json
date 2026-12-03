@@ -15,6 +15,23 @@
   ],
   "entries": [
     {
+      "id": "essence-reroll",
+      "season": "s2",
+      "type": "guide",
+      "status": "released",
+      "title": "精华·癫狂与精华·歇斯底里合成说明",
+      "date": "2026-12-04",
+      "dateLabel": "更新日期",
+      "summary": "两种精华只能和未腐化的亮金装备一起合成：各底材由配方指定的属性、专属装备和职业技能的处理、无形装备的处理，以及合成不了时该查什么。",
+      "tags": [
+        "机制说明",
+        "精华",
+        "合成"
+      ],
+      "source": "essence-reroll.md"
+    },
+
+    {
       "id": "s2-patch-3",
       "season": "s2",
       "type": "patch",
