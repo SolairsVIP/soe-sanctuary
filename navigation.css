@@ -9,3 +9,9 @@
 
 html{scroll-padding-top:94px}
 @media(max-width:700px){html{scroll-padding-top:82px}}
+
+.sg-footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px;padding:20px 16px 0;font:13px/1.6 'Microsoft YaHei','PingFang SC',sans-serif}
+.sg-footer-links a{color:#b9a68a;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.sg-footer-links a:hover,.sg-footer-links a:focus-visible{color:#f1d6a4}
+.updates-footer:has(>.sg-footer-links){flex-wrap:wrap}
+.updates-footer>.sg-footer-links{flex-basis:100%;padding:0}

@@ -1,0 +1,89 @@
+.support-page {
+  margin: 0;
+  background: #11100e;
+  color: #c4b8a5;
+  font: 16px/1.8 'Microsoft YaHei', 'PingFang SC', sans-serif;
+}
+
+.support-page *,
+.support-page *::before,
+.support-page *::after { box-sizing: border-box; }
+.support-page h1,
+.support-page h2,
+.support-page h3 {
+  color: #eddbb8;
+  font-family: 'Songti SC', 'STSong', 'SimSun', serif;
+  line-height: 1.3;
+}
+.support-page h1 { font-size: clamp(38px, 6vw, 72px); margin: 0 0 20px; }
+.support-page h2 { font-size: clamp(24px, 3vw, 34px); margin: 0 0 14px; }
+.support-page h3 { font-size: 23px; margin: 0 0 10px; }
+.support-page p { margin: 0 0 14px; }
+.support-page main a { color: #efca8c; text-underline-offset: 4px; }
+.support-page a:focus-visible { outline: 2px solid #efca8c; outline-offset: 4px; }
+.support-page ul, .support-page ol { margin: 0 0 14px; padding-inline-start: 1.45em; }
+.support-page li + li { margin-top: 6px; }
+
+.support-skip {
+  position: fixed;
+  z-index: 60;
+  inset: 10px auto auto 16px;
+  transform: translateY(-160%);
+  padding: 8px 14px;
+  background: #efca8c;
+  color: #18130d;
+}
+.support-skip:focus { transform: none; }
+.support-shell { width: min(1100px, calc(100% - 40px)); margin-inline: auto; }
+.support-hero {
+  padding-block: clamp(52px, 6vw, 96px);
+  border-bottom: 1px solid #56422a;
+  background:
+    linear-gradient(90deg, #14110e 4%, #14110ee8 34%, #14110e1f 100%),
+    #19140e url('./assets/sanctuary-gate.webp') 66% 48% / cover no-repeat;
+}
+.support-hero p { max-width: 36em; color: #e1d0b3; }
+.support-actions { display: flex; flex-wrap: wrap; gap: 12px 22px; align-items: center; margin-top: 24px; }
+.support-page main .support-button {
+  padding: 9px 18px;
+  border: 1px solid #c1975d;
+  background: #ebc58d;
+  color: #21170e;
+  font-weight: 700;
+  text-decoration: none;
+}
+.support-page main .support-button:hover { background: #f8d9a9; }
+.support-content { padding-block: 52px 64px; }
+.support-content > section + section { margin-top: clamp(44px, 7vw, 80px); }
+.support-grid { display: grid; gap: 16px; }
+.support-grid-two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.support-grid-three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.support-card, .support-preview {
+  border: 1px solid #53412e;
+  background: #1a1713;
+}
+.support-card { padding: clamp(20px, 3.2vw, 36px); }
+.support-card-featured { border-color: #9f783f; background: linear-gradient(145deg, #2b2116, #1a1713); }
+.support-card > :last-child { margin-bottom: 0; }
+.support-price { color: #d4b990; font-variant-numeric: tabular-nums; }
+.support-price strong { color: #f1d3a0; font: 700 48px/1.2 Georgia, serif; }
+.support-page .support-note { color: #b0a28d; font-size: 14px; margin: 12px 0 0; }
+.support-preview { margin: 0; }
+.support-preview img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #100e0c;
+}
+.support-preview-wide img { aspect-ratio: 2 / 1; }
+.support-preview figcaption { padding: 10px 15px; color: #e5d2b1; }
+.support-contact { overflow-wrap: anywhere; }
+.support-policy { max-width: 820px; padding-block: clamp(40px, 7vw, 84px); overflow-wrap: anywhere; }
+.support-policy h2 { margin-top: 34px; }
+.support-footer { border-top: 1px solid #453624; background: #0c0b09; padding-bottom: 24px; }
+
+@media (max-width: 640px) {
+  .support-grid-two, .support-grid-three { grid-template-columns: minmax(0, 1fr); }
+  .support-hero { background-position: 60% center; }
+}
