@@ -15,6 +15,23 @@
   ],
   "entries": [
     {
+      "id": "s2-patch-5",
+      "season": "s2",
+      "type": "patch",
+      "status": "planned",
+      "title": "第二赛季补丁 #5 更新说明",
+      "date": "2026-12-08",
+      "dateLabel": "整理日期",
+      "summary": "补齐全部 T1–T3 地图的炼狱版，修复超级怪抗性、恶魔的回响、地图掉落、技能与客户端问题。",
+      "tags": [
+        "炼狱地图",
+        "超级怪",
+        "恶魔的回响",
+        "客户端修复"
+      ],
+      "source": "s2-patch-5.md"
+    },
+    {
       "id": "essence-reroll",
       "season": "s2",
       "type": "guide",
