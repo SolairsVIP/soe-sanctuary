@@ -22,11 +22,7 @@
 
 ## 升华职业页面
 
-`ascendancies.html` 是独立的升华资料页，交互逻辑和样式分别位于 `ascendancies.js`、`ascendancies.css`。数据在 `data/ascendancies.json`，是 [原中文资料站](https://dev.wdjwxh.com/pd2-new/#ascendancies) v13.0.2 的快照；规则会变化，更新时需重新核对。可使用 UTF-8 原始文件刷新数据，例如：
-
-```powershell
-Invoke-WebRequest -Uri 'https://dev.wdjwxh.com/pd2-new/data/Ascendancies.json' -OutFile 'data/ascendancies.json'
-```
+`ascendancies.html` 是独立的升华资料页，交互逻辑和样式分别位于 `ascendancies.js`、`ascendancies.css`。数据在 `data/ascendancies.json`，保留原职业 ID、英文名与中文旧称搜索。更新时核对本服 `PD2-Sanctuary-of-Exile/s2-mode/data` 中的 `CubeMain.txt`、`Skills.txt`、`TreasureClassEx.txt` 和中文 `PatchString.txt`，并核对 adapter 的配套规则。游戏提示与配方不一致时优先核对实际加成。不要用旧版资料站快照覆盖。
 
 肖像是非官方的奇幻主题示意，来源及授权见 `assets/ascendancies/README.md`。预览时请通过本地 HTTP 服务打开网站（例如 `python -m http.server 4173`），而非直接双击 HTML 文件，以便正常读取资料。
 
@@ -42,7 +38,7 @@ T4 地牢中文名参照 [PD2 汉化资料](https://wiki.projectdiablo2.cn/wiki/
 
 ## 炼狱熔炉页面
 
-`kiln.html` 整理诅咒模式的熔炉获取方式、常用配方和灌注对应表；`kiln.css`、`kiln.js` 与 `kiln-core.js` 提供样式和配方搜索。页面正文不依赖脚本加载。配方以[中文熔炉资料](https://dev.wdjwxh.com/pd2-new/#kiln)与 [Mod v13.0.2 诅咒模式配方表](https://github.com/Lukaszpg/PD2-Sanctuary-of-Exile/blob/db4b47404733545bb9184b2d500a6d74bbba2696/damnation-mode/data/global/excel/CubeMain.txt)核对；部分材料图鉴提示与配方表不一致，本页数量采用配方表。赛季更新时需重新核对。
+`kiln.html` 整理本服 S2 炼狱熔炉的获取方式、常用配方和灌注对应表。配方以 S2 的 `CubeMain.txt` 启用行及实际输入输出为准，同步核对 `damnation.html` 的说明。`kiln.css`、`kiln.js` 与 `kiln-core.js` 提供样式和配方搜索。
 
 “在方块中合成”使用的赫拉迪姆方块图标来自 Blizzard 的 [Arreat Summit](https://classic.battle.net/diablo2exp/items/cube.shtml)，已去除纯色背景并以 28×28 像素显示。
 

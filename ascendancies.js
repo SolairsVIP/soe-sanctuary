@@ -1,4 +1,4 @@
-const source = './data/ascendancies.json';
+const source = './data/ascendancies.json?v=20261214';
 const list = document.getElementById('class-list');
 const detail = document.getElementById('detail');
 const search = document.getElementById('search');
@@ -49,7 +49,7 @@ function showDetail(item, updateHash=true) {
 }
 function renderList() {
   const term=search.value.trim().toLocaleLowerCase();
-  const filtered=classes.filter(item=>(item.title+' '+item.titleZh).toLocaleLowerCase().includes(term));
+  const filtered=classes.filter(item=>[item.title, item.titleZh, ...(item.aliases || [])].join(' ').toLocaleLowerCase().includes(term));
   list.replaceChildren();
   filtered.forEach(item=>{const button=element('button','class-tile');button.type='button';button.dataset.id=item.id;button.setAttribute('aria-pressed',String(item.id===selected));const visual=element('div','tile-image');visual.style.backgroundImage=`url("${imageFor(item,'card')}")`;const text=element('div','tile-text');text.append(element('strong','',item.titleZh),element('small','',item.title));button.append(visual,text);button.addEventListener('click',()=>{showDetail(item); if (window.matchMedia('(max-width: 720px)').matches) detail.scrollIntoView({behavior:'smooth',block:'start'});});list.append(button);});
   count.textContent=`${String(filtered.length).padStart(2,'0')} / ${classes.length}`;empty.hidden=filtered.length>0;
@@ -60,6 +60,6 @@ fetch(source).then(r=>{if(!r.ok) throw new Error('data unavailable');return r.js
   renderGuide(data.filter(item=>['about','ascension','respec'].includes(item.id)));
   const hash=decodeURIComponent(location.hash.slice(1));selected=(classes.find(item=>item.id===hash)||classes[0]).id;
   renderList();showDetail(classes.find(item=>item.id===selected),false);
-}).catch(()=>{count.textContent='资料载入失败';detail.replaceChildren(element('p','loading','资料暂时无法载入，请通过下方链接查看原始资料。'));});
+}).catch(()=>{count.textContent='资料载入失败';detail.replaceChildren(element('p','loading','升华资料暂时无法载入，请稍后刷新页面。'));});
 search.addEventListener('input',renderList);
 window.addEventListener('hashchange',()=>{const id=decodeURIComponent(location.hash.slice(1));const item=classes.find(entry=>entry.id===id);if(item) showDetail(item,false);});
