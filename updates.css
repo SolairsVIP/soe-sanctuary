@@ -41,6 +41,11 @@
 .skin-pair:has(.skin-inarius-cast) a{aspect-ratio:1.16}
 .patch-content .skin-inarius-cast img{width:113%;top:-1%;left:-13%}
 .patch-content .skin-andoain-nec img{width:119%;top:-20%;left:-8%}
+.patch-content img[src$="/s2-patch-8/arc-bars.png"]{width:286px;image-rendering:pixelated;margin:0 auto}
+@media(min-width:1100px){
+ .patch-content p:has(> img[src$="/s2-patch-8/arc-bars.png"]){float:right;margin:0 0 16px 28px}
+ .note-section:has(> #hud){display:flow-root}
+}
 @media(max-width:700px){
  .skin-gallery{gap:5px;margin:16px 0 20px}
  .skin-shot figcaption{font-size:11px;letter-spacing:0;padding:7px 1px 10px}
